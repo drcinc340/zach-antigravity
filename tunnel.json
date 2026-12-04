@@ -1,0 +1,20 @@
+{
+  "v": 2,
+  "rep_slot": {
+    "v": 1,
+    "iter": 100000,
+    "salt": "CuDpEX0HRN5F4Iym4y3aSA==",
+    "iv": "2n4mUSbqdlhSEEz0",
+    "ct": "6kP5USBq/PLgjQSs0oVwvAo0g+qtyLlXoeqtW01MBLk9ZL8Qyez9Z27WLFgpUyL7x3kMZ/1XICRuv//1EWDuWtifjMMQtsaJrZsxiSPDtmDEkQ2QYyaSUjHDeG4i+84BvRNVZZstoRxU/n238OJcN9AM/trkvlHutQJS09yT2pJA7EkwM4lzXsHrcMl0SIQCE7wLzr4BfESb2SB3oHI6I70TagEmVk3JM7I=",
+    "updatedAt": "2026-12-04T04:11:01.640Z"
+  },
+  "overseer_slot": {
+    "v": 1,
+    "iter": 100000,
+    "salt": "O3MbMMHL2+rIMPWKCpiHrg==",
+    "iv": "E5p2NMZCEPWEG58j",
+    "ct": "MiIU7ydESnlFQZggIvv4et6pMJ66OZyJbgC6cUDhaqRZlGVa7mTlgJ5+9JQz9BNuYxiUpnsD8K4IU4E+FXvx4lxQbZbSXAFQV7hc1hpcOCZ+tzNjxtQoA/Uq3SdZ8jicZzQyOZajeQaPauDRmKYdkzhvrvX+YJqXwcL95egYjLqizVDoCEDYOADoiklaZCpRsUfQlYysKksFGiJY4EPcfNbUYOc30oId81M=",
+    "updatedAt": "2026-12-04T04:11:01.651Z"
+  },
+  "updatedAt": "2026-12-04T04:11:01.651Z"
+}
